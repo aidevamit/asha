@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #140E13;
+  --foreground: #FFF5E6;
+  --color-midnight-plum: #140E13;
+  --color-champagne-gold: #D4AF77;
+  --color-blush-pink: #E8B4B8;
+  --color-warm-ivory: #FFF5E6;
+  --color-deep-rose: #8C4658;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-cursive: var(--font-alex-brush), cursive;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle cinematic noise & vignette overlay */
+.cinematic-vignette {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(20, 14, 19, 0.2) 0%,
+    rgba(20, 14, 19, 0.75) 75%,
+    rgba(20, 14, 19, 0.95) 100%
+  );
+}
+
+.glow-champagne {
+  box-shadow: 0 0 35px -5px rgba(212, 175, 119, 0.35);
+}
+
+.text-glow {
+  text-shadow: 0 0 25px rgba(212, 175, 119, 0.3);
+}
