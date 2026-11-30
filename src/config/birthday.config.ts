@@ -63,8 +63,8 @@ export const ALL_SCENE_IDS: SceneId[] = SCENE_SEQUENCE.map((s) => s.id);
 
 export const birthdayConfig: BirthdayConfig = {
   recipient: {
-    name: 'Asha',
-    nickname: 'Ashu',
+    name: 'Jerry',
+    nickname: 'Jerry',
     birthdayDate: 'November 30',
   },
   sender: {
@@ -86,7 +86,7 @@ export const birthdayConfig: BirthdayConfig = {
       'Here is to dreaming bigger, laughing louder, and thriving brighter with every sunset.',
     ],
     handwrittenLetter: {
-      salutation: 'Dearest Asha,',
+      salutation: 'Dearest Jerry,',
       paragraphs: [
         'Words often fall short when trying to express how genuinely radiant you make the world around you. Today is a celebration not just of the day you arrived, but of the kindness, brilliance, and warmth you bring to every single life you touch.',
         'Watching your journey and seeing your courage through every chapter inspires everyone who knows you. As you turn another year wiser, know that you are deeply cherished, respected, and loved beyond measure.',
@@ -97,7 +97,7 @@ export const birthdayConfig: BirthdayConfig = {
       postScript: 'P.S. Make sure you made a wish before the candle went out!',
     },
     finalMessage: {
-      title: 'Happy Birthday, Asha!',
+      title: 'Happy Birthday, Jerry!',
       subtitle: 'May your brightest dreams take flight today and always.',
       cheer: 'Cheers to another extraordinary year of magic!',
     },
